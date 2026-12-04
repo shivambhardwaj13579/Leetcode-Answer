@@ -134,6 +134,7 @@
 | [1927-sum-game](https://github.com/shivambhardwaj13579/Leetcode-Answer/tree/master/1927-sum-game) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shivambhardwaj13579/Leetcode-Answer/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/shivambhardwaj13579/Leetcode-Answer/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3884-first-matching-character-from-both-ends](https://github.com/shivambhardwaj13579/Leetcode-Answer/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |
@@ -150,6 +151,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shivambhardwaj13579/Leetcode-Answer/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/shivambhardwaj13579/Leetcode-Answer/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/shivambhardwaj13579/Leetcode-Answer/tree/master/0061-rotate-list) |
+| [3884-first-matching-character-from-both-ends](https://github.com/shivambhardwaj13579/Leetcode-Answer/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
