@@ -134,6 +134,7 @@
 | [1927-sum-game](https://github.com/shivambhardwaj13579/Leetcode-Answer/tree/master/1927-sum-game) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shivambhardwaj13579/Leetcode-Answer/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/shivambhardwaj13579/Leetcode-Answer/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shivambhardwaj13579/Leetcode-Answer/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shivambhardwaj13579/Leetcode-Answer/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
@@ -187,6 +188,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/shivambhardwaj13579/Leetcode-Answer/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/shivambhardwaj13579/Leetcode-Answer/tree/master/0042-trapping-rain-water) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shivambhardwaj13579/Leetcode-Answer/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -225,6 +227,7 @@
 | [0054-spiral-matrix](https://github.com/shivambhardwaj13579/Leetcode-Answer/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/shivambhardwaj13579/Leetcode-Answer/tree/master/0067-add-binary) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shivambhardwaj13579/Leetcode-Answer/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shivambhardwaj13579/Leetcode-Answer/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3847-find-the-score-difference-in-a-game](https://github.com/shivambhardwaj13579/Leetcode-Answer/tree/master/3847-find-the-score-difference-in-a-game) |
 ## Matrix
 |  |
